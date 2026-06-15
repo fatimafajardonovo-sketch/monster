@@ -1,0 +1,152 @@
+*  {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+
+    font-family: Arial, sans-serif;
+    --color-primary: #d3faf5;
+    --color-white: #ffffff;
+    --color-grey: #f0f0f0;
+    --color-black: #000000;
+    
+}
+
+body {
+    
+    background-color: var(--color-primary);
+    margin: 0;
+    padding: 3rem;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+
+
+/*GRID DE CARDS*/
+#contenedor__cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.monstruo__card {
+    background: var(--color-white);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 3px 10px var(--color-black);
+    transition: transform .2s ease, box-shadow .2s ease;
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px var(--color-black);
+    }
+    
+}
+
+.monstruo__info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.btn-ver-mas {
+    border: none;
+    background: #4cbbac;
+    color: var(--color-white);
+    padding: .75rem;
+    border-radius: 8px;
+    cursor: pointer;
+    &:hover { 
+        background: #7fdbcf;
+    }
+}
+
+
+/*Card monstruo*/
+
+.detalle-card {
+  margin: 0 auto;
+  background: var(--color-white);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px var(--color-black);
+
+  & h2 {
+    text-align: center;
+    background: #173e55;
+    color: var(--color-white);
+    padding: 1.5rem;
+    margin: 0;
+    letter-spacing: 1px;
+  }
+}
+
+.detalle-content {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+
+.detalle-image {
+  flex: 1;
+  max-width: 350px;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px var(--color-black);
+  object-fit: cover;
+}
+
+
+.detalle-info {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+
+  & h3 {
+    color: #3709db;
+    border-bottom: 2px solid var(--color-grey);
+    padding-bottom: .5rem;
+  }
+}
+
+
+.general-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .5rem;
+
+  & p {
+    background: var(--color-grey);
+    padding: .6rem .8rem;
+    border-radius: 8px;
+  }
+}
+
+
+.estadisticas {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  justify-items: start;
+
+  & p {
+    background: var(--color-grey);
+    padding: .8rem;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: transform .2s ease;
+
+    &:hover {
+      transform: translateY(-3px);
+    }
+  }
+}
